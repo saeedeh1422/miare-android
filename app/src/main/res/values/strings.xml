@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">AndroidCodeChallenge</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="sorting_by">Sorting by:</string>
+    <string name="goals">Goals: %1$s</string>
+</resources>
